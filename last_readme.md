@@ -46,17 +46,21 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 
 | Company | Role | Location | Application/Link | Date Posted |
 | ------- | ---- | -------- | ---------------- | ----------- |
+| Summit Credit Union | Software/Application Engineer Intern | Cottage Grove, WI | <a href="https://go.vansh.nyc/28O?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
+| ↳ | Data Analyst Intern | Cottage Grove, WI | <a href="https://go.vansh.nyc/28P?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
+| Evolve Technology | Applied Scientist Intern, CV and Sensor Fusion | Waltham, MA | <a href="https://go.vansh.nyc/28Q?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 24 |
+| Zions Bancorporation | Software Engineer Intern | Midvale, UT | <a href="https://go.vansh.nyc/28N?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | Weave | Data Engineer Intern | Lehi, UT | <a href="https://go.vansh.nyc/28z?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | Wavestone | Undergraduate Cybersecurity Intern 🛂 | Pittsburgh, PA | <a href="https://go.vansh.nyc/28y?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | Veolia | Manufacturing Software Engineer Intern | Boulder, CO | <a href="https://go.vansh.nyc/28p?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | Vallourec | Business Development Data & Analytics Intern | Houston, TX | <a href="https://go.vansh.nyc/28I?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | ↳ | Data Analyst Intern | Houston, TX | <a href="https://go.vansh.nyc/28A?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | United Educators | Data Engineer Intern | Bethesda, MD | <a href="https://go.vansh.nyc/287?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
-| QuEra Computing | Applied AI Engineer Intern | Boston, MA | <a href="https://go.vansh.nyc/289?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | Port Authority NY NJ | Roadside Tolling and Data Analytics Intern | New York, NY | <a href="https://go.vansh.nyc/28q?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | PCL Construction | Student AI Developer Intern | Edmonton, Canada | <a href="https://go.vansh.nyc/28x?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | OceanX | Data & AI Intern | New York, NY | <a href="https://go.vansh.nyc/28G?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | Kepler Communications Inc. | Guidance, Navigation and Control (GNC) Software Intern | Toronto, Canada | <a href="https://go.vansh.nyc/28w?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
+| Cummins | Information Technology Intern | Columbus, IN | <a href="https://go.vansh.nyc/28R?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | Cincinnati Financial | Data Science Intern | Fairfield, OH | <a href="https://go.vansh.nyc/28H?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | ByteDance | Software Engineer Project Intern, AI Agent Security | San Jose, CA | <a href="https://go.vansh.nyc/28L?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 23 |
 | TD Synnex | AI Pioneer Intern | Mississauga, Canada | <a href="https://go.vansh.nyc/28E?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Dec 22 |
@@ -2596,6 +2600,7 @@ This repo is inspired by [Pitt CSC & Simplify Repo](https://github.com/SimplifyJ
 | BlinqLABS | Java Web Development Intern | Remote</br>United States | <a href="https://go.vansh.nyc/Qw?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Feb 2021 |
 | Barkback | Software Intern | Santa Barbara, CA | <a href="https://go.vansh.nyc/Qv?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Mar 2016 |
 | Northwestern Mutual | Application Development Intern | Milwaukee, WI | <a href="https://go.vansh.nyc/Qu?s=y"><img src="https://i.imgur.com/u1KNU8z.png" width="118" alt="Apply"></a> | Oct 2015 |
+| QuEra Computing | Applied AI Engineer Intern | Boston, MA | 🔒 | Dec 23 |
 | Kepler Communications Inc. | Flight Software Engineer Intern | Toronto, Canada | 🔒 | Dec 23 |
 | Kepler Communications Inc. | Embedded Software Engineering Intern | Toronto, Canada | 🔒 | Dec 22 |
 | New Western Acquisitions | Software Development Intern | Irving, TX | 🔒 | Dec 21 |
